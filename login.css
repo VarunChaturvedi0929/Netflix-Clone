@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:url("images/hero.jpeg") center center/cover no-repeat;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+}
+
+nav{
+    position:absolute;
+    top:20px;
+    left:50px;
+    z-index:2;
+}
+
+.logo{
+    width:150px;
+}
+
+.login-box{
+    position:relative;
+    z-index:2;
+    width:400px;
+    background:rgba(0,0,0,0.75);
+    padding:60px;
+    border-radius:8px;
+    color:#fff;
+}
+
+.login-box h1{
+    margin-bottom:30px;
+    font-size:32px;
+}
+
+.login-box input{
+    width:100%;
+    padding:16px;
+    margin-bottom:18px;
+    border:none;
+    border-radius:4px;
+    background:#333;
+    color:#fff;
+    font-size:16px;
+}
+
+.login-box input:focus{
+    outline:2px solid #fff;
+}
+
+.login-box button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:4px;
+    background:#e50914;
+    color:#fff;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-box button:hover{
+    background:#c11119;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:15px;
+    font-size:14px;
+}
+
+.options a{
+    color:#b3b3b3;
+    text-decoration:none;
+}
+
+.options a:hover{
+    text-decoration:underline;
+}
+
+.signup{
+    margin-top:40px;
+    color:#b3b3b3;
+}
+
+.signup a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.signup a:hover{
+    text-decoration:underline;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    nav{
+        left:20px;
+    }
+
+    .logo{
+        width:110px;
+    }
+
+    .login-box{
+        width:90%;
+        padding:40px 25px;
+    }
+}

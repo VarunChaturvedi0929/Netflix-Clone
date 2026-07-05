@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone | Varun Chaturvedi</title>
+    <link rel="icon" href="images/net1.jpeg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+
+    <img src="images/net1.jpeg" class="logo" alt="Netflix">
+
+    <div class="nav-right">
+        <input type="text" id="search" placeholder="Search movies...">
+        <button class="signin-btn" onclick="window.location.href='login.html'">
+            Sign In
+        </button>
+    </div>
+
+</nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1>Unlimited movies, TV shows and more</h1>
+            <h3>Starts at ₹149. Cancel anytime.</h3>
+
+            <p>Ready to watch? Enter your email to create or restart your membership.</p>
+
+            <div class="email-box">
+                <input type="email" placeholder="Email address">
+                <button>Get Started ></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending -->
+    <section class="movies-section">
+    <h2>🔥 Trending Now</h2>
+    <div class="movie-row" id="trending"></div>
+
+    <h2>🎥 Popular</h2>
+    <div class="movie-row" id="popular"></div>
+
+    <h2>⭐ Top Rated</h2>
+    <div class="movie-row" id="topRated"></div>
+
+    <h2>💥 Action</h2>
+    <div class="movie-row" id="action"></div>
+
+    <h2>😂 Comedy</h2>
+    <div class="movie-row" id="comedy"></div>
+</section>
+
+    <!-- Features -->
+    <section class="features">
+        <h2>More Reasons to Join</h2>
+
+        <div class="feature-container">
+
+            <div class="card">
+                <h3>Enjoy on your TV</h3>
+                <p>Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV and more.</p>
+                <img src="images/tv.jpeg" alt="">
+            </div>
+
+            <div class="card">
+                <h3>Download your shows</h3>
+                <p>Save your favourites easily and always have something to watch.</p>
+                <img src="images/download.jpeg" alt="">
+            </div>
+
+            <div class="card">
+                <h3>Watch everywhere</h3>
+                <p>Stream unlimited movies and TV shows on your phone, tablet, laptop and TV.</p>
+                <img src="images/watch.jpeg" alt="">
+            </div>
+
+            <div class="card">
+                <h3>Create profiles for kids</h3>
+                <p>Send kids on adventures with their favourite characters in a space made just for them.</p>
+                <img src="images/kids.jpeg" alt="">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-box">
+            <button class="faq-question">
+                What is Netflix?
+                <span>+</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>Netflix is a streaming service offering movies, TV shows and more.</p>
+            </div>
+        </div>
+
+        <div class="faq-box">
+            <button class="faq-question">
+                How much does Netflix cost?
+                <span>+</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>Plans start at ₹149 per month with no extra costs.</p>
+            </div>
+        </div>
+
+        <div class="faq-box">
+            <button class="faq-question">
+                Where can I watch?
+                <span>+</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>Watch anywhere on your phone, tablet, laptop or TV.</p>
+            </div>
+        </div>
+
+        <div class="faq-box">
+            <button class="faq-question">
+                How do I cancel?
+                <span>+</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>You can cancel your membership anytime.</p>
+            </div>
+        </div>
+
+    </section>
+<footer class="footer">
+
+    <p class="contact">Questions? Call 000-800-919-1694</p>
+
+    <div class="footer-links">
+
+        <a href="#">FAQ</a>
+        <a href="#">Help Centre</a>
+        <a href="#">Account</a>
+        <a href="#">Media Centre</a>
+
+        <a href="#">Investor Relations</a>
+        <a href="#">Jobs</a>
+        <a href="#">Ways to Watch</a>
+        <a href="#">Terms of Use</a>
+
+        <a href="#">Privacy</a>
+        <a href="#">Cookie Preferences</a>
+        <a href="#">Corporate Information</a>
+        <a href="#">Contact Us</a>
+
+        <a href="#">Speed Test</a>
+        <a href="#">Legal Notices</a>
+        <a href="#">Only on Netflix</a>
+
+    </div>
+
+    <button class="language-btn">🌐 English</button>
+
+    
+    <p class="copyright">
+© 2026 Netflix Clone | Created by Varun Chaturvedi
+</p>
+
+</footer>
+    <div class="movie-modal" id="movieModal">
+
+    <div class="modal-content">
+
+        <span class="close">&times;</span>
+
+        <img id="modalPoster">
+
+        <h2 id="modalTitle"></h2>
+
+        <p><strong>⭐ Rating:</strong> <span id="modalRating"></span></p>
+
+        <p><strong>📅 Release:</strong> <span id="modalDate"></span></p>
+
+        <p id="modalOverview"></p>
+        <button id="watchTrailer" class="trailer-btn">
+     ▶ Watch Trailer
+      </button>
+
+    </div>
+</div>
+ <script src="script.js"></script>
+
+
+</body>
+</html>
